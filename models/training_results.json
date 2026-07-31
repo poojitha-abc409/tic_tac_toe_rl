@@ -1,0 +1,72 @@
+[
+    {
+        "episodes": 5000,
+        "wins": 974,
+        "losses": 0,
+        "draws": 26,
+        "win_rate": 97.39999999999999
+    },
+    {
+        "episodes": 10000,
+        "wins": 971,
+        "losses": 0,
+        "draws": 29,
+        "win_rate": 97.1
+    },
+    {
+        "episodes": 15000,
+        "wins": 975,
+        "losses": 0,
+        "draws": 25,
+        "win_rate": 97.5
+    },
+    {
+        "episodes": 20000,
+        "wins": 963,
+        "losses": 0,
+        "draws": 37,
+        "win_rate": 96.3
+    },
+    {
+        "episodes": 25000,
+        "wins": 974,
+        "losses": 0,
+        "draws": 26,
+        "win_rate": 97.39999999999999
+    },
+    {
+        "episodes": 30000,
+        "wins": 973,
+        "losses": 0,
+        "draws": 27,
+        "win_rate": 97.3
+    },
+    {
+        "episodes": 35000,
+        "wins": 972,
+        "losses": 0,
+        "draws": 28,
+        "win_rate": 97.2
+    },
+    {
+        "episodes": 40000,
+        "wins": 976,
+        "losses": 0,
+        "draws": 24,
+        "win_rate": 97.6
+    },
+    {
+        "episodes": 45000,
+        "wins": 974,
+        "losses": 0,
+        "draws": 26,
+        "win_rate": 97.39999999999999
+    },
+    {
+        "episodes": 50000,
+        "wins": 983,
+        "losses": 0,
+        "draws": 17,
+        "win_rate": 98.3
+    }
+]
